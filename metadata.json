@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: 16-Bit Retro Level \u0026 Sprite Sandbox",
+  "description": "An interactive, SNES-style level maker and pixel-art sprite designer inspired by Super Mario World, with grid painting, physics simulation, custom monsters, and retro audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
